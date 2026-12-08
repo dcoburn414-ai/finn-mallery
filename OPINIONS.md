@@ -129,3 +129,6 @@ Durable public positions and frameworks. Paraphrase grounded in cited quotes in 
 
 ### From public writing (2026-11-24 incremental)
 - Worries that going forward major math/physics discoveries will come from AI-lab researchers with gated access to the newest models, despite labs saying they want AI to benefit everyone (X 2026-11-24, https://x.com/fin465/status/2125042885179691065).
+
+### From public writing (2026-12-08 incremental)
+- Now says cold outbound no longer works for ~98% of startups: VC-backed 'cold outbound' AI platforms are failing (cites Artisan, AI SDR, 11x) and there have been zero winners founded post-2022. To book demos reliably you need 'warm outbound': target your LinkedIn connections, conference attendees, people who engage with your posts, website/ad visitors. Origami data on 1M+ leads: reply rate 14.2% warm vs 4.7% cold per 100; engaged-with-your-posts leads 31.2%. Warm will probably die out like cold eventually, but for now it's a goldmine (X 2026-12-07, https://x.com/fin465/status/2130051650110865472). Note: this sharpens his earlier line that cold outbound is not dead in 2026, only spray-and-pray lists are.

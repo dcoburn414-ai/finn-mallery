@@ -140,3 +140,7 @@ Young SF AI founder who sounds like a GTM operator first and a hype poster secon
 
 ### From public writing (2026-11-24 incremental)
 96. "kinda insane when you think about it that going forward, probably all monumental discoveries in math/physics/ etc. will be made by internal AI lab researchers with gated access to the very newest & most powerful models" — X — https://x.com/fin465/status/2125042885179691065 (2026-11-24)
+
+### From public writing (2026-12-08 incremental)
+97. "After 3+ years building in the space, i can tell you that cold outbound no longer works for ~98% of startups." — X (quote) — https://x.com/fin465/status/2130051650110865472 (2026-12-07)
+98. "Will prob eventually die out like cold, but for now its a goldmine" — X (quote) — https://x.com/fin465/status/2130051650110865472 (2026-12-07)
